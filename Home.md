@@ -16,7 +16,7 @@ Si surgen más consultas o faltan cosas: https://threejs.org/examples/
 
 ### OrbitControls
 
-* controls = new THREE.OrbitControls( camera, renderer.domElement )
+* `controls = new THREE.OrbitControls( camera, renderer.domElement )`
 
 ### Animation
 
