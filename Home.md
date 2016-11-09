@@ -11,7 +11,8 @@ Usar three.min.js o three.js porque Three.js asume que las carpetas que requiere
 
 Paginas clave de Three animacion:
 
-http://unboring.net/workflows/animation.html
+* http://blog.andrewray.me/how-to-export-a-rigged-animated-model-from-3ds-max-three-js/
+* http://unboring.net/workflows/animation.html
 
 ## * **Three.js**
 
