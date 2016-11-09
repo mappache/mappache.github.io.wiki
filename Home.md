@@ -1,6 +1,32 @@
-Welcome to the mappache.github.io wiki!
+# Bienvenido a la wiki Mappache!
+
+### _Aqui se comentan los comentarios importantes para tener en cuenta durante un tiempo_
 En Awe-standard.js existe la funcion awe_mesh_object.move_to (position, animation) (linea 486) que es una buena pista para animar .obj o .js 
 
 linea 578: autoplay_texture, utilizar una textura como un video.
 
 Usar three.min.js o three.js porque Three.js asume que las carpetas que requiere estan en el mismo lugar que el archivo, sin embargo, three.js crea carpetas ocultas.
+
+## * **Three.js**
+
+Si surgen más consultas o faltan cosas: https://threejs.org/examples/
+
+### OrbitControls
+
+* controls = new THREE.OrbitControls( camera, renderer.domElement )
+
+### Animation
+
+* ``skinnedMesh.nombrearchivo.useVertexTexture = false;
+					 var animation = new THREE.Animation(
+    				     skinnedMesh,
+  				         geometry.animation
+   					 ); ``
+
+
+
+
+
+## * **Awe.js**
+
+
