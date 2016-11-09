@@ -46,5 +46,6 @@ Si surgen más consultas o faltan cosas: https://threejs.org/examples/
 
 ## * **Awe.js**
 
+Si surgen más consultas o faltan cosas: https://github.com/awe-media/awe.js/wiki/awe.js-api-overview
 
 
