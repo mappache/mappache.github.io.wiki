@@ -49,3 +49,31 @@ Si surgen más consultas o faltan cosas: https://threejs.org/examples/
 Si surgen más consultas o faltan cosas: https://github.com/awe-media/awe.js/wiki
 
 
+### Video stream class: 
+example line: 134 (js/AWE/awe-standard.js)
+
+### Scene class:
+example line: 182 (js/AWE/awe-standard.js)
+
+### Texture class
+example line: 249 (js/AWE/awe-standard.js)
+
+### Material class
+examople line: 384 (js/AWE/awe-standard.js)
+
+### Sound class
+example line: 395 (js/AWE/awe-standard.js)
+
+### MeshObject class
+example line: 403 (js/AWE/awe-standard.js)
+
+### POI class
+example line: 783 (js/AWE/awe-standard.js)
+
+### POV class
+example line: 816 (js/AWE/awe-standard.js)
+
+### Projection class
+example line: 901 (js/AWE/awe-standard.js)
+
+
