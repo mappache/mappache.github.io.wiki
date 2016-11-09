@@ -17,6 +17,8 @@ Si surgen más consultas o faltan cosas: https://threejs.org/examples/
 ### OrbitControls
 
 * `controls = new THREE.OrbitControls( camera, renderer.domElement )`
+* `controls.addEventListener( 'change', render )`
+_para hacer que funcione conviene definir las cosas fuera de las funciones _
 
 ### Animation
 
